@@ -86,12 +86,10 @@ async function seed() {
       upsertUserWithCredential(
         { usersCollection: collections.usersCollection, accountsCollection },
         {
-          name: "Tariq Mahmud (Admin)",
+          name: "Mahbub Alam Abid (Admin)",
           email: "admin@bechakena.demo",
-          image:
-            "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80",
-          profileImage:
-            "https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80",
+          image: "",
+          profileImage: "",
           phone: "+8801711000001",
           address: "Gulshan 1, Dhaka 1212",
           role: "admin",
@@ -108,10 +106,8 @@ async function seed() {
         {
           name: "Nadia Rahman",
           email: "buyer@bechakena.demo",
-          image:
-            "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80",
-          profileImage:
-            "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80",
+          image: "",
+          profileImage: "",
           phone: "+8801811000002",
           address: "Dhanmondi 27, Dhaka 1209",
           role: "user",
@@ -128,10 +124,8 @@ async function seed() {
         {
           name: "Rafiq Hasan",
           email: "seller@bechakena.demo",
-          image:
-            "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80",
-          profileImage:
-            "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=400&q=80",
+          image: "",
+          profileImage: "",
           phone: "+8801911000003",
           address: "Banani Road 11, Dhaka 1213",
           role: "seller",
